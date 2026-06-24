@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Moushin Saheb ❤️ Begum Dipanwita</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#fff0f5,#ffe4ec);
+overflow-x:hidden;
+color:#444;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.card{
+width:95%;
+max-width:850px;
+background:rgba(255,255,255,0.92);
+backdrop-filter:blur(10px);
+border-radius:30px;
+padding:30px;
+text-align:center;
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+
+.photo{
+width:100%;
+max-width:420px;
+border-radius:25px;
+margin:20px auto;
+display:block;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+h1{
+font-size:2.4rem;
+color:#ff4d88;
+}
+
+.subtitle{
+margin-top:10px;
+font-size:1.1rem;
+}
+
+.heart{
+font-size:55px;
+animation:beat 1s infinite;
+margin-bottom:10px;
+cursor:pointer;
+}
+
+@keyframes beat{
+50%{transform:scale(1.15);}
+}
+
+.section{
+margin-top:35px;
+padding:20px;
+border-radius:20px;
+background:#fff7fa;
+}
+
+.quote{
+font-style:italic;
+color:#ff4d88;
+line-height:1.8;
+}
+
+.counter{
+font-size:1.6rem;
+font-weight:bold;
+color:#ff4d88;
+margin-top:15px;
+}
+
+button{
+border:none;
+padding:14px 28px;
+border-radius:30px;
+background:#ff4d88;
+color:white;
+font-size:16px;
+cursor:pointer;
+margin-top:15px;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+#letter{
+display:none;
+margin-top:20px;
+line-height:1.9;
+text-align:left;
+}
+
+#result{
+display:none;
+font-size:1.2rem;
+color:#ff4d88;
+font-weight:bold;
+margin-top:20px;
+}
+
+input{
+padding:12px;
+margin:8px;
+border:none;
+border-radius:12px;
+background:#f5f5f5;
+width:220px;
+}
+
+.floating-heart{
+position:fixed;
+bottom:-20px;
+font-size:20px;
+animation:float 8s linear infinite;
+opacity:.8;
+pointer-events:none;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(-110vh);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<audio id="music" loop>
+<source src="romantic-music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="hero">
+<div class="card">
+
+<div class="heart" onclick="startExperience()">❤️</div>
+
+<h1> Moushin Saheb ❤️ Begum Dipanwita</h1>
+
+<p class="subtitle">
+Tap the heart to begin our little story...
+</p>
+
+<img src="couple.jpg" class="photo" alt="Our Photo">
+
+<div class="section">
+<h2>🌹 Our Journey</h2>
+<p>Our journey began on 23 May 2026</p>
+<div class="counter" id="daysTogether"></div>
+</div>
+
+<div class="section">
+<h2>💖 A Promise</h2>
+<p class="quote">
+"In every ups & down of life,
+every corner of life,
+we will be together.
+No one can break our understanding,
+our transparency,
+and our bond."
+</p>
+</div>
+
+<div class="section">
+<h2>💌 My Heart</h2>
+
+<button onclick="showLetter()">
+Open My Heart 💌
+</button>
+
+<div id="letter">
+<p>
+My Begum Dipanwita,
+</p>
+
+<br>
+
+<p>
+Since the day we met,
+life has taken a Different path,
+become more meaningful.
+</p>
+
+<p>
+Through every smile,
+every challenge,
+every success,
+and every difficult moment,
+I want us to stand beside each other.
+</p>
+
+<p>
+I don't just love you,
+I trust you,
+understand you,
+respect you,
+and cherish the bond we share.
+</p>
+
+<p>
+No matter where life takes us,
+I hope we keep choosing each other,
+again and again.
+& share everything with each other,
+
+And Never Let any other person to control your relation
+</p>
+
+<br>
+
+<p>
+Forever my Tomato's 🍅,
+<br><br>
+❤️ Moushin
+</p>
+</div>
+</div>
+
+<div class="section">
+<h2>🎵 Our Music</h2>
+
+<button onclick="playMusic()">
+Play Romantic Music 🎹
+</button>
+</div>
+
+<div class="section">
+<h2>📅 Let's Make Another Memory</h2>
+
+<input type="date" id="date"><br>
+<input type="time" id="time"><br>
+
+<button onclick="confirmDate()">
+Confirm Our Date ❤️
+</button>
+
+<div id="result">
+Yay! ❤️<br><br>
+I can't wait to spend this special time with you,
+Begum Dipanwita. 🌹<br><br>
+Another beautiful memory awaits us.
+</div>
+</div>
+
+<div class="section">
+<h2>🌹 Forever Together</h2>
+
+<p style="font-size:1.2rem">
+You are my favorite place in this world.
+</p>
+
+<div style="font-size:60px;margin-top:15px;">
+❤️
+</div>
+</div>
+
+</div>
+</div>
+
+<script>
+
+function startExperience(){
+document.getElementById("music").play().catch(()=>{});
+}
+
+function playMusic(){
+document.getElementById("music").play();
+}
+
+function showLetter(){
+document.getElementById("letter").style.display="block";
+}
+
+function confirmDate(){
+document.getElementById("result").style.display="block";
+}
+
+function calculateDays(){
+
+const startDate = new Date("2026-05-23");
+const today = new Date();
+
+const diff = today - startDate;
+
+const days = Math.floor(diff / (1000*60*60*24));
+
+document.getElementById("daysTogether").innerHTML =
+days + " Days Together ❤️";
+}
+
+calculateDays();
+
+function createHeart(){
+
+const heart = document.createElement("div");
+
+heart.className = "floating-heart";
+
+heart.innerHTML = "❤️";
+
+heart.style.left = Math.random()*100 + "vw";
+
+heart.style.fontSize =
+(Math.random()*25 + 15) + "px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+}
+
+setInterval(createHeart,500);
+
+</script>
+
+</body>
+</html>
